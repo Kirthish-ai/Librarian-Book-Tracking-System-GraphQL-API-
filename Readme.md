@@ -296,15 +296,4 @@ Paste GraphQL queries in the playground and execute.
 * Replace IDs in queries with real database IDs
 * Default fine rate = 10 per day
 
----
 
-# 📄 License
-
-Educational project for academic use.
-
----
-
-# 🙌 Author
-
-Kirthish Shetty
-GraphQL Librarian Tracking Mini Project
